@@ -1,7 +1,7 @@
 ---
-layout: about
-path: /about
-url: index.html
+layout: page
+title: About
+permalink: /about/
 ---
 
 ## Hi, I'm Shengyang!

@@ -1,0 +1,8 @@
+{% if include.work.doi %}
+  <a href="https://doi.org/{{ include.work.doi }}">{{ include.work.short_venue }} ↗</a>
+{% endif %}
+{% if include.work.arxiv %}
+  <a href="https://arxiv.org/abs/{{ include.work.arxiv }}">arXiv ↗</a>
+  <a href="https://arxiv.org/html/{{ include.work.arxiv }}v{{ include.work.version }}">Figures ↗</a>
+{% endif %}
+{% if include.work.code %}<a href="{{ include.work.code }}">Code ↗</a>{% endif %}

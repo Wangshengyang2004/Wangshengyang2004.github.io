@@ -1,0 +1,1 @@
+{{ include.work.tracks | join: ' + ' }} <span>·</span> {% if include.work.short_venue %}{{ include.work.short_venue }} {% endif %}{{ include.work.date | date: '%Y' }}

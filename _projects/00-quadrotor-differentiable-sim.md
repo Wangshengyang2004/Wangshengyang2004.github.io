@@ -1,19 +1,19 @@
 ---
 layout: project
+order: 5
 title: Vision-Based Quadrotor Navigation
 date: 2026-05-01
-image: /public/images/placeholder.svg
-permalink: "quadrotor-navigation.html"
+permalink: /quadrotor-navigation.html
+tracks: [Engineering]
+topics: [ROS, VisFly, Sim-to-real]
+summary: Taking a vision policy from a flight simulator to a physical drone, from reward tuning to the ROS control interface.
+image: navigation.svg
+alt: Illustration of a flight path between obstacles
 ---
+## Training in VisFly
 
-## Overview
-Vision-conditioned quadrotor policies trained in VisFly with full-dynamics differentiable simulation. Policies output collective thrust and body-rate commands to navigate cluttered environments, with ROS-based sim-to-real deployment on physical UAVs (ViSYS Lab, Shanghai Jiao Tong University, Jun 2025 – May 2026).
+At the ViSYS Lab at Shanghai Jiao Tong University, I trained quadrotors to navigate cluttered environments. The simulator models the vehicle's full dynamics, including how it rotates as it accelerates.
 
-### Approach
-TODO
+## Deploying with ROS
 
-### Results
-TODO
-
-### Media
-TODO: add photos, video, and a link to the code.
+The policy takes visual observations and produces collective thrust and body-rate commands. I worked on reward tuning and the ROS integration that carries those commands to a physical UAV.

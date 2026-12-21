@@ -1,19 +1,18 @@
 ---
 layout: project
+order: 8
 title: Bayesian Model Predictive Control
 date: 2025-01-01
-image: /public/images/placeholder.svg
-permalink: "bayes-mpc.html"
+permalink: /bayes-mpc.html
+tracks: [Engineering]
+topics: [Optimal control, CasADi]
+summary: A from-scratch implementation of Bayesian MPC that uses posterior sampling to explore uncertain dynamics.
+image: mpc.svg
+alt: Conceptual plot of candidate trajectories branching from an observed state
+code: https://github.com/Wangshengyang2004/BayesMPC
 ---
+## Planning under uncertainty
 
-## Overview
-From-scratch reproduction of a published method that uses posterior sampling for efficient model exploration. Code: [BayesMPC](https://github.com/Wangshengyang2004/BayesMPC).
+How should a controller choose its next action while it is still learning the system dynamics? This reproduction uses posterior sampling to select a plausible model and plan control actions under that model.
 
-### Approach
-TODO
-
-### Results
-TODO
-
-### Media
-TODO: add photos, video, and a link to the code.
+I implemented the model predictive controller in CasADi. As new observations arrive, the controller can revise its plan using the updated model distribution.

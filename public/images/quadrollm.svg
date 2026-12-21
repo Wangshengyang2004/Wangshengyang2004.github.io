@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <g id="quad" stroke="#46356b" stroke-width="7" stroke-linecap="round">
+      <path d="M-48 0h96m-88 1v-14M40 1v-14M-60-14h40m40 0h40"/>
+      <rect x="-19" y="-12" width="38" height="25" fill="#a68bd6" rx="6"/>
+    </g>
+  </defs>
+  <path fill="#eee8fa" d="M0 0h800v450H0z"/>
+  <g fill="none" stroke="#c8b9e3" stroke-width="2"><path d="M46 356H754M46 225H754M46 94H754" stroke-dasharray="6 8"/>
+  <path d="M50 344C190 344 343 80 476 80S604 344 751 344" stroke="#8c6ec2" stroke-width="4"/></g>
+  <use xlink:href="#quad" transform="translate(75 342)" opacity=".4"/>
+  <use xlink:href="#quad" transform="translate(182 293) rotate(-100)" opacity=".5"/>
+  <use xlink:href="#quad" transform="translate(267 222) rotate(-194)" opacity=".65"/>
+  <use xlink:href="#quad" transform="translate(359 135) rotate(-285)" opacity=".8"/>
+  <use xlink:href="#quad" transform="translate(473 80) rotate(-360)"/>
+  <use xlink:href="#quad" transform="translate(566 130) rotate(-460)" opacity=".8"/>
+  <use xlink:href="#quad" transform="translate(612 225) rotate(-555)" opacity=".65"/>
+  <use xlink:href="#quad" transform="translate(662 304) rotate(-650)" opacity=".5"/>
+  <use xlink:href="#quad" transform="translate(741 344) scale(.85)" opacity=".4"/>
+</svg>

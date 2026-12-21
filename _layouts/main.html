@@ -1,18 +1,10 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   {% include head.html %}
-
   <body>
-
-    <div id="wrapper">
-
-      {% include header.html %}
-
-      {{ content }}
-
-      {% include footer.html %}
-
-    </div>
-
+    <a class="skip" href="#main">Skip to content</a>
+    {% include header.html %}
+    {{ content }}
+    {% include footer.html %}
   </body>
 </html>

@@ -1,19 +1,19 @@
 ---
 layout: project
-title: "QuadroLLM: LLM-Guided Reward Evolution"
+order: 4
+title: QuadroLLM
 date: 2026-05-01
-image: /public/images/placeholder.svg
-permalink: "quadrollm.html"
+permalink: /quadrollm.html
+tracks: [Engineering]
+topics: [Reinforcement learning, Isaac Lab]
+summary: Using language models to refine rewards for quadrotor maneuvers, from hovering to double flips in simulation.
+image: quadrollm.svg
+alt: Schematic of a quadrotor completing two rotations
 ---
+## Designing rewards for agile flight
 
-## Overview
-LLM-guided reward shaping and evolution for reinforcement learning of agile quadrotor maneuvers, including double flips, trained in vectorized Isaac Gym, Isaac Sim, and Isaac Lab environments. Reached a 70% improvement over human-designed reward baselines in simulation and zero-shot hover transfer to a physical UAV (Edge Intelligence Lab, Duke Kunshan University).
+At Duke Kunshan University's Edge Intelligence Lab, I worked on using language models to write and revise reward functions for reinforcement learning. The training loop evaluates each reward through the behavior of a quadrotor policy.
 
-### Approach
-TODO
+## Simulation and hardware
 
-### Results
-TODO
-
-### Media
-TODO: add photos, video, and a link to the code.
+I built parallel training environments using Isaac Gym, Isaac Sim and Isaac Lab. On the simulated double-flip task, the project reported a 70% improvement over hand-designed reward baselines. For the hardware experiment, a hover policy flew on a physical quadrotor without further training.

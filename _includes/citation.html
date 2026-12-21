@@ -1,0 +1,5 @@
+{% if include.work.doi %}
+  <a href="https://doi.org/{{ include.work.doi }}">{{ include.work.paper | escape }} ↗</a>
+{% else %}
+  <a href="https://arxiv.org/abs/{{ include.work.arxiv }}">{{ include.work.paper | escape }} ↗</a>
+{% endif %}
