@@ -1,7 +1,8 @@
 ---
 layout: project
 order: 6
-title: LLM Agent-Driven Robot Arm Manipulation
+title: RUA (Robot Use Agent)
+status: Ongoing
 date: 2026-05-01
 permalink: /llm-agent-arm.html
 tracks: [Engineering]

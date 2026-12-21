@@ -1,1 +1,8 @@
-{{ include.work.tracks | join: ' + ' }} <span>·</span> {% if include.work.arxiv %}{{ include.work.date | date: '%b %Y' }}{% else %}{{ include.work.date | date: '%Y' }}{% endif %}
+{{ include.work.tracks | join: ' + ' }} <span>·</span>
+{% if include.work.status %}
+  {{ include.work.status | escape }}
+{% elsif include.work.arxiv %}
+  {{ include.work.date | date: '%b %Y' }}
+{% else %}
+  {{ include.work.date | date: '%Y' }}
+{% endif %}
