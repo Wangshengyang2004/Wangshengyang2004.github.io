@@ -127,6 +127,10 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-
 .reading p + p, .reading a + p, .reading li { margin-top: 12px; }
 .reading .lead { font-size: 1.25rem; }
 .reading .links { margin-top: 20px; }
+.project-plot { max-width: 680px; margin: 28px auto; }
+.project-plot a { display: block; cursor: zoom-in; }
+.project-plot img { background: white; border-radius: 14px; border: 1px solid var(--line); }
+.project-plot figcaption { margin-top: 10px; color: var(--muted); font-size: .95rem; }
 .cover { width: 100%; border-radius: 20px; margin: 32px auto; }
 
 @media (prefers-reduced-motion: no-preference) {

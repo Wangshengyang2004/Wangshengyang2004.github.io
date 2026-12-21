@@ -1,0 +1,7 @@
+{% assign plot_url = '/public/images/' | append: include.image | relative_url %}
+<figure class="project-plot">
+  <a href="{{ plot_url }}">
+    <img src="{{ plot_url }}" alt="{{ include.alt | escape }}" width="{{ include.width }}" height="{{ include.height }}" loading="lazy">
+  </a>
+  <figcaption>{{ include.caption | escape }}</figcaption>
+</figure>
