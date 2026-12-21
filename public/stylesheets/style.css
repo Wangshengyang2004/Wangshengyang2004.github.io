@@ -88,8 +88,26 @@ time, .date { color: var(--muted); font-variant-numeric: tabular-nums; min-width
 .media { border-radius: 15px; overflow: hidden; background: #fff; }
 .media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .copy { padding: 6px 12px 6px 0; }
-.meta { color: var(--accent); font-size: .81rem; font-weight: 600; letter-spacing: .015em; }
-.meta span { padding: 0 3px; }
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  color: var(--accent);
+  font-size: .81rem;
+  font-weight: 600;
+  letter-spacing: .015em;
+}
+.acceptance {
+  background: var(--accent);
+  color: var(--panel);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: .875rem;
+  font-weight: 650;
+  letter-spacing: normal;
+  text-underline-offset: 2px;
+}
 .card h3 { margin: 7px 0 10px; }
 .tags { gap: 5px 8px; flex-wrap: wrap; margin: 14px 0 18px; }
 .tags li { background: var(--tint); font-size: .77rem; padding: 3px 10px; border-radius: 20px; }

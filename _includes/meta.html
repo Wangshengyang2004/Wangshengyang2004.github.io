@@ -1,8 +1,13 @@
-{{ include.work.tracks | join: ' + ' }} <span>·</span>
-{% if include.work.status %}
-  {{ include.work.status | escape }}
-{% elsif include.work.arxiv %}
-  {{ include.work.date | date: '%b %Y' }}
-{% else %}
-  {{ include.work.date | date: '%Y' }}
+<span>
+  {{ include.work.tracks | join: ' + ' }} ·
+  {% if include.work.status %}
+    {{ include.work.status | escape }}
+  {% elsif include.work.arxiv %}
+    {{ include.work.date | date: '%b %Y' }}
+  {% else %}
+    {{ include.work.date | date: '%Y' }}
+  {% endif %}
+</span>
+{% if include.work.doi and include.work.short_venue %}
+  <a class="acceptance" href="https://doi.org/{{ include.work.doi }}">Accepted by {{ include.work.short_venue }} ({{ include.work.journal_year }}) ↗</a>
 {% endif %}

@@ -5,7 +5,7 @@ title: StableTracker
 date: 2025-09-17
 journal_year: 2026
 venue: IEEE Robotics and Automation Letters
-short_venue: RA-L
+short_venue: IEEE RA-L
 doi: 10.1109/LRA.2026.3761672
 permalink: /projects/stabletracker/
 tracks: [Research]

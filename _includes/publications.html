@@ -3,8 +3,8 @@
   {% for work in papers %}
     <li>
       <span class="date">
+        {% if work.short_venue %}<strong>{{ work.short_venue }} · {{ work.journal_year }}</strong><br>{% endif %}
         arXiv · {{ work.date | date: '%b %Y' }}
-        {% if work.short_venue %}<br>{{ work.short_venue }} · {{ work.journal_year }}{% endif %}
       </span>
       <div>
         <h3>{% include citation.html work=work %}</h3>
