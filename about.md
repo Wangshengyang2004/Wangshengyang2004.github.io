@@ -12,7 +12,7 @@ You can also browse [Northwestern's public MSR student directory](https://www.mc
 
 ## A little beyond robotics
 
-I enjoy photography and connecting with people across cultures. I speak both English and Chinese, so feel free to say hello in either.
+I enjoy playing ping-pong, taking photos, and connecting with people across cultures. I speak both English and Chinese, so feel free to say hello in either.
 
 ## Say hello
 
