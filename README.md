@@ -11,6 +11,7 @@ Use Jekyll 3.10 with `kramdown-parser-gfm`. Run `jekyll build --safe` for a stat
 Create one Markdown file per project in `_projects/`. Keep the permalink stable when changing its title or display order.
 
 - Set `layout: project`, `order`, `title`, `date`, `permalink`, `summary`, `topics`, `image` and `alt`. Images live in `public/images/`.
+- For a silent looping demo, add `video: filename.mp4` and put the 16:9 clip in `public/videos/`. The card and detail page use `image` as its poster.
 - Set `status: Ongoing` to display the project status in place of the date on the homepage and detail page.
 - Use `tracks: [Research]`, `[Engineering]` or `[Research, Engineering]`. The same document supplies the homepage card and detail page.
 - Set `code` for a public repository. For a paper, supply `paper` (full title), `authors`, `arxiv` (quoted identifier without version) and `version` (number). Use the first public release (arXiv v1) for `date` even after revisions or journal acceptance. For a journal article, set `doi`, `venue`, `short_venue` and `journal_year` separately. The publication list uses the DOI as its primary link when available.

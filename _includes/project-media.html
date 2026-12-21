@@ -1,0 +1,15 @@
+{% assign poster = '/public/images/' | append: include.work.image | relative_url %}
+{% if include.work.video %}
+  <video class="{% if include.card %}media{% else %}cover{% endif %}" width="800" height="450"
+         src="{{ '/public/videos/' | append: include.work.video | relative_url }}"
+         poster="{{ poster }}" aria-label="{{ include.work.alt | escape }}"
+         controls muted loop playsinline preload="none">
+    <img src="{{ poster }}" alt="{{ include.work.alt | escape }}">
+  </video>
+{% elsif include.card %}
+  <a class="media" href="{{ include.work.url | relative_url }}" aria-label="View {{ include.work.title | escape }}" tabindex="-1">
+    <img src="{{ poster }}" width="800" height="450" alt="{{ include.work.alt | escape }}" {% unless include.first %}loading="lazy"{% endunless %}>
+  </a>
+{% else %}
+  <img class="cover" src="{{ poster }}" alt="{{ include.work.alt | escape }}" width="800" height="450">
+{% endif %}

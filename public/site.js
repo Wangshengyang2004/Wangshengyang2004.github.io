@@ -38,3 +38,18 @@ if (filters) {
     });
   }
 }
+
+for (const video of document.querySelectorAll('video')) {
+  if (!matchMedia('(prefers-reduced-motion: no-preference)').matches) continue;
+  let resume = true;
+  const observer = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) {
+      // Native controls remain available when the browser blocks autoplay.
+      if (resume) video.play().catch(() => {});
+    } else if (!video.paused || video.played.length) {
+      resume = !video.paused;
+      video.pause();
+    }
+  });
+  observer.observe(video);
+}

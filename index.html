@@ -42,9 +42,7 @@ title: Robotics portfolio
       {% assign projects = site.projects | sort: 'order' %}
       {% for work in projects %}
         <article class="card" data-tracks="{{ work.tracks | join: ' ' }}">
-          <a class="media" href="{{ work.url | relative_url }}" aria-label="View {{ work.title | escape }}" tabindex="-1">
-            <img src="{{ '/public/images/' | append: work.image | relative_url }}" width="800" height="450" alt="{{ work.alt | escape }}" {% unless forloop.first %}loading="lazy"{% endunless %}>
-          </a>
+          {% include project-media.html work=work card=true first=forloop.first %}
           <div class="copy">
             <p class="meta">{% include meta.html work=work %}</p>
             <h3><a href="{{ work.url | relative_url }}">{{ work.title }}</a></h3>
