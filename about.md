@@ -8,7 +8,7 @@ permalink: /about/
 
 I'm a master's student in [Northwestern University's MS in Robotics program](https://www.mccormick.northwestern.edu/robotics/), based in Evanston, Illinois. Before Northwestern, I studied data science at Duke Kunshan University and interdisciplinary studies at Duke University.
 
-You can also browse [Northwestern's public MSR student directory](https://www.mccormick.northwestern.edu/robotics/people/current-students/index.html).
+You can also find me in [Northwestern's MSR student directory](https://www.mccormick.northwestern.edu/robotics/people/current-students/wang-shengyang.html).
 
 ## A little beyond robotics
 
