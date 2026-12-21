@@ -4,7 +4,7 @@ order: 2
 title: Simple but Stable, Fast and Safe
 date: 2026-04-12
 permalink: /projects/avoidance/
-tracks: [Research, Engineering]
+tracks: [Research]
 topics: [Obstacle avoidance, Sim-to-real]
 summary: A controller trained on simulated depth images flew through unfamiliar outdoor environments at speeds up to 7.5 m/s.
 image: publication-avoidance.jpg
