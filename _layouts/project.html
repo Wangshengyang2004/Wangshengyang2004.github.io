@@ -12,7 +12,7 @@ layout: main
   <img class="cover" src="{{ '/public/images/' | append: page.image | relative_url }}" alt="{{ page.alt | escape }}" width="800" height="450">
   {{ content }}
   {% if page.paper %}
-    <h2>{{ page.venue | default: "Publication" }}</h2>
+    <h2>{{ page.venue | default: "Publication" }}{% if page.journal_year %} · {{ page.journal_year }}{% endif %}</h2>
     {% include citation.html work=page %}
     <p>{{ page.authors }}</p>
   {% endif %}

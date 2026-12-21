@@ -12,6 +12,6 @@ Create one Markdown file per project in `_projects/`. Keep the permalink stable 
 
 - Set `layout: project`, `order`, `title`, `date`, `permalink`, `summary`, `topics`, `image` and `alt`. Images live in `public/images/`.
 - Use `tracks: [Research]`, `[Engineering]` or `[Research, Engineering]`. The same document supplies the homepage card and detail page.
-- Set `code` for a public repository. For a paper, supply `paper` (full title), `authors`, `arxiv` (quoted identifier without version) and `version` (number). For a journal article, also set `doi`, `venue`, `short_venue` and the publication date. The publication list uses the DOI as its primary link when available.
+- Set `code` for a public repository. For a paper, supply `paper` (full title), `authors`, `arxiv` (quoted identifier without version) and `version` (number). Use the first public release (arXiv v1) for `date` even after revisions or journal acceptance. For a journal article, set `doi`, `venue`, `short_venue` and `journal_year` separately. The publication list uses the DOI as its primary link when available.
 
 News and background are in `index.html`. Contact links live in `_config.yml`.
