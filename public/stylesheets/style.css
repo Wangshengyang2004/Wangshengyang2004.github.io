@@ -39,7 +39,7 @@ header { border-bottom: 1px solid var(--line); }
 .top, .links, .section-head, .filters, .tags, footer { display: flex; align-items: center; }
 .top { gap: clamp(16px, 3vw, 36px); min-height: 72px; font-size: .925rem; }
 .top a { color: var(--ink); }
-.brand { font-size: 1.25rem; letter-spacing: -.06em; font-weight: 760; margin-right: auto; }
+.brand { font-size: 1.25rem; letter-spacing: -.035em; white-space: nowrap; font-weight: 760; margin-right: auto; }
 .theme { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); color: var(--ink); }
 .theme:hover { background: var(--panel); }
 .theme[aria-pressed="true"] .moon, .theme[aria-pressed="false"] .sun { display: none; }
@@ -128,14 +128,20 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-
   .reading .back { margin-bottom: 26px; }
 }
 @media (max-width: 470px) {
-  .top { gap: 10px; font-size: .79rem; }
-  .theme { width: 30px; height: 30px; }
+  .top {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-between;
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .brand { grid-column: 1 / -1; grid-row: 1; }
+  .theme { grid-column: 4; grid-row: 1; justify-self: end; width: 32px; height: 32px; }
   .affiliation { font-size: .91rem; }
   .filters { width: 100%; }
   .filters button { flex: 1; padding: 8px 10px; }
   .links { gap: 10px 14px; font-size: .875rem; }
 }
 @media (max-width: 365px) {
-  .top { gap: 8px; font-size: .74rem; }
   .links { gap: 10px; }
 }
