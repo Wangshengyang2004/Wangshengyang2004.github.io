@@ -2,7 +2,7 @@
 layout: project
 order: 9
 title: Bayesian Model Predictive Control
-date: 2025-01-01
+date: 2025-05-11
 permalink: /bayes-mpc.html
 tracks: [Engineering]
 topics: [Optimal control, CasADi]

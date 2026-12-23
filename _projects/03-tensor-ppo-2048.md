@@ -2,7 +2,7 @@
 layout: project
 order: 8
 title: Tensorized PPO for 2048
-date: 2025-01-01
+date: 2025-05-11
 permalink: /tensor-ppo-2048.html
 tracks: [Engineering]
 topics: [PyTorch, Triton, PPO]

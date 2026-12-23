@@ -3,7 +3,6 @@ layout: project
 order: 4
 title: Son of a Stitch
 date: 2026-12-13
-show_month: true
 permalink: /projects/son-of-a-stitch/
 tracks: [Engineering]
 topics: [Computer vision, Camera calibration, UR7e]
