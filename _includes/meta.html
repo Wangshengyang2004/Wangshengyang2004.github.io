@@ -2,7 +2,7 @@
   {{ include.work.tracks | join: ' + ' }} ·
   {% if include.work.status %}
     {{ include.work.status | escape }}
-  {% elsif include.work.arxiv %}
+  {% elsif include.work.arxiv or include.work.show_month %}
     {{ include.work.date | date: '%b %Y' }}
   {% else %}
     {{ include.work.date | date: '%Y' }}
