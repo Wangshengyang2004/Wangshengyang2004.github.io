@@ -1,6 +1,6 @@
 ---
 layout: project
-order: 7
+order: 8
 title: Tensorized PPO for 2048
 date: 2025-01-01
 permalink: /tensor-ppo-2048.html

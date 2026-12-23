@@ -1,6 +1,6 @@
 ---
 layout: project
-order: 4
+order: 5
 title: QuadroLLM
 date: 2026-05-01
 permalink: /quadrollm.html

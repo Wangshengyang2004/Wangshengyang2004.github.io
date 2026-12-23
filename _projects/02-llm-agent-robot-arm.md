@@ -1,6 +1,6 @@
 ---
 layout: project
-order: 6
+order: 7
 title: RUA (Robot Use Agent)
 status: Ongoing
 date: 2026-05-01

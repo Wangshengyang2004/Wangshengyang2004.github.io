@@ -1,6 +1,6 @@
 ---
 layout: project
-order: 8
+order: 9
 title: Bayesian Model Predictive Control
 date: 2025-01-01
 permalink: /bayes-mpc.html

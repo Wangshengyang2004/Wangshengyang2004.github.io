@@ -1,6 +1,6 @@
 ---
 layout: project
-order: 5
+order: 6
 title: Vision-Based Quadrotor Navigation
 date: 2026-05-01
 permalink: /quadrotor-navigation.html
