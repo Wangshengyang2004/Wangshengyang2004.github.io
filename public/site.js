@@ -39,6 +39,18 @@ if (filters) {
   }
 }
 
+const chapters = document.querySelector('.chapters');
+if (chapters) {
+  const demo = document.querySelector('video.cover');
+  chapters.hidden = false;
+  for (const button of chapters.querySelectorAll('button')) {
+    button.addEventListener('click', () => {
+      demo.currentTime = Number(button.dataset.start);
+      demo.play().catch(() => {});
+    });
+  }
+}
+
 for (const video of document.querySelectorAll('video')) {
   if (!matchMedia('(prefers-reduced-motion: no-preference)').matches) continue;
   let resume = true;

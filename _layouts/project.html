@@ -10,6 +10,13 @@ layout: main
     <div class="links">{% include resources.html work=page %}</div>
   {% endif %}
   {% include project-media.html work=page %}
+  {% if page.chapters %}
+    <div class="chapters" role="group" aria-label="Jump to video chapter" hidden>
+      {% for chapter in page.chapters %}
+        <button type="button" data-start="{{ chapter[0] }}">{{ chapter[1] }}</button>
+      {% endfor %}
+    </div>
+  {% endif %}
   {{ content }}
   {% if page.paper %}
     <h2>{{ page.venue | default: "Publication" }}{% if page.journal_year %} · {{ page.journal_year }}{% endif %}</h2>

@@ -8,8 +8,16 @@ tracks: [Engineering]
 topics: [Computer vision, Camera calibration, UR7e]
 summary: For our ME 450 embroidery robot, I used a ChArUco board for precise camera calibration and two AprilTags for quick realignment.
 image: son-of-a-stitch.jpg
-video: son-of-a-stitch.mp4
-alt: A UR7e stitches a five-point star and fills a dog silhouette with yarn, followed by a view of all four designs.
+video: son-of-a-stitch-demo.mp4
+preview_video: son-of-a-stitch.mp4
+alt: A UR7e uses a punch needle to embroider a star, a labradoodle, a poppy and a hand-drawn cloud.
+chapters:
+  - [6, Calibration]
+  - [25, Star]
+  - [51, Labradoodle]
+  - [77, Poppy]
+  - [96, Cloud]
+  - [123, Result]
 ---
 ## Calibrating the cameras
 
@@ -32,7 +40,7 @@ At the final demo, the wrist camera was initially too close to see both tags. We
 
 ## Four designs, 928 stitches
 
-We tested four ways of creating a pattern on one 160 mm square of fabric. The time-lapse above shows the robot outlining a five-point star in 81 stitches and filling a labradoodle silhouette from an image in 283 stitches.
+We tested four ways of creating a pattern on one 160 mm square of fabric. The demo shows the robot outlining a five-point star in 81 stitches and filling a labradoodle silhouette from an image in 283 stitches.
 
 <div class="project-pair">
   {% include project-plot.html

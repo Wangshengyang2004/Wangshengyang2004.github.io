@@ -140,6 +140,9 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-
 .project-plot a { display: block; cursor: zoom-in; }
 .project-plot img { background: white; border-radius: 14px; border: 1px solid var(--line); }
 .project-plot figcaption { margin-top: 10px; color: var(--muted); font-size: .95rem; }
+.chapters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: -16px; }
+.chapters button { padding: 6px 13px; border-radius: 18px; background: var(--tint); color: var(--accent); font-size: .88rem; font-weight: 550; }
+.chapters button:hover { background: var(--accent); color: var(--panel); }
 .cover { width: 100%; border-radius: 20px; margin: 32px auto; }
 
 @media (prefers-reduced-motion: no-preference) {

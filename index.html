@@ -49,7 +49,7 @@ title: Robotics portfolio
             <p>{{ work.summary }}</p>
             <ul class="tags">{% for topic in work.topics %}<li>{{ topic }}</li>{% endfor %}</ul>
             <div class="links">
-              <a href="{{ work.url | relative_url }}" aria-label="Read about {{ work.title | escape }}">Project →</a>
+              <a href="{{ work.url | relative_url }}" aria-label="Read about {{ work.title | escape }}{% if work.preview_video %} and watch the full demo{% endif %}">Project{% if work.preview_video %} &amp; full demo{% endif %} →</a>
               {% include resources.html work=work %}
             </div>
           </div>
