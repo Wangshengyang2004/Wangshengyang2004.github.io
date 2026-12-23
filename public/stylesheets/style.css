@@ -61,7 +61,8 @@ header { border-bottom: 1px solid var(--line); }
 .bio { font-size: clamp(1.06rem, 1.55vw, 1.25rem); line-height: 1.55; margin: 20px 0 23px; max-width: 65ch; text-wrap: balance; }
 .links { flex-wrap: wrap; font-size: .925rem; gap: 8px 22px; }
 .links a { font-weight: 600; }
-.intro .links a { color: var(--ink); }
+.intro .links a { display: inline-flex; align-items: center; gap: .4em; color: var(--ink); }
+.intro .links svg { width: 1.2em; height: 1.2em; }
 .news { border-block: 1px solid var(--line); padding: 21px 0; display: flex; gap: 7%; }
 .news h2 { font-size: 1.25rem; line-height: 1.4; }
 .news li { display: flex; gap: 24px; }
@@ -159,6 +160,7 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-
 @media (max-width: 700px) {
   .top { font-size: .84rem; min-height: 62px; gap: 14px; }
   .brand { font-size: 1.05rem; }
+  .intro .links { font-size: .875rem; }
   .card, .background, .papers li { grid-template-columns: 1fr; }
   .bio { margin: 14px 0 18px; }
   .news { display: block; font-size: .94rem; }
@@ -191,6 +193,9 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-
   .brand { grid-column: 1 / -1; grid-row: 1; }
   .theme { grid-column: 4; grid-row: 1; justify-self: end; width: 32px; height: 32px; }
   .affiliation { font-size: .91rem; }
+  .intro .links { justify-content: space-evenly; }
+  .intro .links a { flex-direction: column; gap: 4px; }
+  .intro .links svg { width: 21px; height: 21px; }
   .filters { width: 100%; }
   .filters button { flex: 1; padding: 8px 10px; }
   .links { gap: 10px 14px; font-size: .875rem; }

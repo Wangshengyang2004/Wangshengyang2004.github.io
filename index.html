@@ -9,10 +9,20 @@ title: Robotics portfolio
       <h1>{{ site.title }}</h1>
       <p class="affiliation">M.S. in Robotics · <a href="https://www.mccormick.northwestern.edu/robotics/">Northwestern University</a></p>
       <p class="bio">I study how robots learn to act in the physical world. My interests include reinforcement learning, differentiable simulation and robotic manipulation.</p>
+      {% comment %}Profile SVGs from Simple Icons v11.15.0 (CC0).{% endcomment %}
       <nav class="links" aria-label="Profiles">
-        <a href="{{ site.github_url }}">GitHub ↗</a>
-        <a href="{{ site.google_scholar_url | escape }}">Google Scholar ↗</a>
-        <a href="{{ site.linkedin_url }}">LinkedIn ↗</a>
+        <a href="{{ site.github_url }}">
+          {% include icons/github.svg %}
+          GitHub ↗
+        </a>
+        <a href="{{ site.google_scholar_url | escape }}">
+          {% include icons/googlescholar.svg %}
+          Google Scholar ↗
+        </a>
+        <a href="{{ site.linkedin_url }}">
+          {% include icons/linkedin.svg %}
+          LinkedIn ↗
+        </a>
       </nav>
     </div>
   </section>
