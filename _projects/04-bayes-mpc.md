@@ -6,41 +6,40 @@ date: 2025-05-11
 permalink: /bayes-mpc.html
 tracks: [Engineering]
 topics: [Optimal control, Bayesian learning, CasADi]
-summary: I built a controller that learns how a car and trailer respond to steering, then replans the next three seconds of motion ten times a second.
+summary: How quickly can a controller learn to reverse a trailer? I tested Bayesian MPC against a controller that already knew the vehicle and the goal.
 image: bayes-mpc.webp
-video: bayes-mpc-demo.mp4
-preview_video: bayes-mpc.mp4
-alt: A simulated car tows a trailer before and after 100 training episodes. The dashed line shows the predicted path and the solid line shows the driven path.
-code: https://github.com/Wangshengyang2004/BayesMPC
+video: bayes-mpc.mp4
+alt: A purple car reverses a green trailer toward a marked reference point using an initial sample, the learned model and the known parameters.
+code: /public/downloads/bayes-mpc.zip
 chapters:
-  - [0, Before learning]
-  - [11, Steering estimate]
-  - [21, After 100 episodes]
-  - [32, Paths]
-  - [38, All 16 trials]
+  - [0, Initial sample]
+  - [8, Posterior mean]
+  - [16, Known parameters]
 ---
-## How the car changes its plan
+## Reversing a trailer
 
-Watch the dashed line as the car turns. It shows the path the controller predicts for the next three seconds. The car follows only the first **0.1 seconds** of that plan. Then the controller reads the new state and solves again. The solid line traces where the car actually went in the simulation.
+When a car backs up, a small steering error can make the trailer swing away from its target. I revisited my [original course project](https://github.com/Wangshengyang2004/BayesMPC/tree/49052b193e8b33c801c70e44eafa9d095d53f01b) to reconstruct the reversing experiment in [Wabersich and Zeilinger’s Bayesian MPC paper](https://proceedings.mlr.press/v120/wabersich20a.html).
 
-I implemented [Wabersich and Zeilinger’s Bayesian MPC method](https://arxiv.org/abs/2005.11744) in CasADi. At the start of each episode, the controller samples one model from its current belief about the steering, trailer dynamics and cost function. It keeps that model for all 30 planning steps, then uses the observed transitions and final cost to update its beliefs.
+The video isolates one maneuver with process noise turned off. All three runs start in the same pose. Watch the green trailer’s axle as the car stops. The second run uses the mean of the model distribution after 250 episodes. The third uses the true parameters.
 
-## Learning the steering response
+## What the controller learns
 
-The steering gain determines how quickly the front wheels turn for a given command. In this run, the simulator used a gain of **0.400**. After 100 episodes, the estimated mean reached **0.404**.
-
-{% include project-plot.html
-   image="bayes-steering.webp" width="1600" height="900"
-   alt="The estimated steering gain approaches 0.400 as its 95% credible interval narrows over 100 episodes."
-   caption="The shaded band shows the 95% credible interval. The posterior standard deviation fell from 0.175 to 0.016." %}
-
-## Did the controller improve?
-
-I tested two models from the same training run, one sampled before learning and one after 100 episodes. Each pair started from the same state and experienced the same disturbances. The video follows trial 11 at one-third speed. Its terminal cost fell from 6.14 to 5.42. This score accounts for the final position, alignment, speed and learned cost terms.
+In the experiment, the controller samples a steering response, trailer length and goal offset at the start of each episode. Every 0.1 seconds it replans with less time left to finish. After the maneuver, the observed motion and a noisy terminal score update the distribution for the next episode.
 
 {% include project-plot.html
-   image="bayes-trials.webp" width="1600" height="900"
-   alt="Paired terminal costs for 16 disturbance sequences. The model sampled after training scored lower in seven trials and higher in nine."
-   caption="Each line connects two runs with identical disturbances. Lower cost is better." %}
+   image="bayes-parameters.png" width="1760" height="672"
+   alt="Mean absolute errors for steering gain, trailer length and two goal offsets fall over 250 episodes."
+   caption="Average error in the posterior mean across 200 systems. Both vertical axes use a log scale." %}
 
-The mean cost fell from **3.56 to 2.97**, largely because of big improvements in trials 6 and 14. The later model scored better in only **7 of 16** pairs. The steering estimate became much more precise, but that alone did not make the controller consistently better.
+## How close did it get?
+
+I ran **200 systems for 250 episodes each**. In every pair, both controllers started in the same state and received the same disturbances. I subtracted the known-parameter controller’s terminal cost from the learning controller’s cost. The median gap fell from **0.800 in episode 1 to 0.036 in episode 15**.
+
+{% include project-plot.html
+   image="bayes-regret.png" width="1870" height="782"
+   alt="The median terminal cost gap falls sharply in the first 15 episodes and fluctuates near zero later on."
+   caption="The shaded band covers the middle half of the systems. Negative values mean the sampled controller scored better on that trial." %}
+
+The early drop resembles Figure 1 in the paper. The numerical results depend on assumptions about the geometry, prior and solver. About 93% of episodes in each group exceeded at least one soft state limit, including small excursions. The plotted cost excludes those penalties. With penalties included, the comparison was inconclusive.
+
+[Download the code, assumptions and paired results (ZIP)]({{ page.code | relative_url }})
