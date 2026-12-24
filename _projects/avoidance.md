@@ -23,4 +23,4 @@ At speed, a path through the trees can be geometrically clear yet impossible for
 
 The team identified the aircraft's physical parameters and used them in a differentiable simulator. The resulting policy transferred to new outdoor scenes without additional training. Flight tests included dense forest and speeds up to 7.5 m/s.
 
-For the deployment side of my work at ViSYS, see [Vision-Based Quadrotor Navigation]({{ '/quadrotor-navigation.html' | relative_url }}).
+At Shanghai Jiao Tong University’s ViSYS Lab, I trained navigation policies in VisFly, tuned their rewards and worked on the ROS interface that sent thrust and body-rate commands to the aircraft.
